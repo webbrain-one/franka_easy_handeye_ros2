@@ -1,0 +1,46 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+.ros/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.conda/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.pcd
+*.ply
+
+# Calibration results (user-specific)
+*.yaml.bak
+result-*.yaml
+
+# Large media files (optional - uncomment if needed)
+# *.gif
+# *.jpg
+# *.png
+
