@@ -1,0 +1,20 @@
+# Hand-eye calibration configuration for Franka FR3 + Realsense L515
+# Eye-on-base setup: Camera is fixed, marker attached to end-effector
+
+handeye:
+  ros__parameters:
+    # Calibration name (used for saving calibration results)
+    name: "fr3_l515_eye_on_base"
+    
+    # Calibration type: "eye_on_base" or "eye_in_hand"
+    calibration_type: "eye_on_base"
+    
+    # Robot frames (Franka FR3)
+    # Note: These may need to be adjusted based on your robot URDF
+    robot_base_frame: "fr3_link0"      # Robot base frame
+    robot_effector_frame: "fr3_link8"  # End-effector frame (or "fr3_hand" if using gripper)
+    
+    # Tracking system frames (Realsense L515 + ArUco)
+    tracking_base_frame: "camera_color_optical_frame"  # Camera optical frame
+    tracking_marker_frame: "aruco_marker"              # ArUco marker frame published by aruco detection
+
