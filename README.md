@@ -64,7 +64,7 @@ This package has been tested on:
 ```
 Ubuntu 22.04 LTS (Jammy Jellyfish)
 ├── ROS2 Humble Hawksbill
-├── Franka FR3 with libfranka 0.13.x
+├── Franka FR3 with libfranka 0.18.x
 ├── Intel RealSense L515 with librealsense 2.51.1
 └── Python 3.10
 ```
@@ -102,7 +102,7 @@ git clone https://github.com/JMU-ROBOTICS-VIVA/ros2_aruco.git
 ```bash
 # Clone this repository
 cd ~/your_ws/src
-git clone https://github.com/YOUR_USERNAME/franka_easy_handeye_ros2.git
+git clone https://github.com/yanrihong/franka_easy_handeye_ros2.git
 
 # Clone easy_handeye2 (if not already present)
 git clone https://github.com/marcoesposito1988/easy_handeye2.git
@@ -254,7 +254,7 @@ franka_easy_handeye_ros2/
 ```
 Ubuntu 22.04 LTS (Jammy Jellyfish)
 ├── ROS2 Humble Hawksbill
-├── Franka FR3 + libfranka 0.13.x
+├── Franka FR3 + libfranka 0.18.x
 ├── Intel RealSense L515 + librealsense 2.51.1
 └── Python 3.10
 ```
@@ -302,7 +302,7 @@ git clone https://github.com/JMU-ROBOTICS-VIVA/ros2_aruco.git
 ```bash
 # 克隆本仓库
 cd ~/your_ws/src
-git clone https://github.com/YOUR_USERNAME/franka_easy_handeye_ros2.git
+git clone https://github.com/yanrihong/franka_easy_handeye_ros2.git
 
 # 克隆 easy_handeye2（如果尚未存在）
 git clone https://github.com/marcoesposito1988/easy_handeye2.git
