@@ -1,3 +1,5 @@
+
+
 # Franka Easy Hand-Eye Calibration (ROS2)
 
 [English](#english) | [中文](#中文)
@@ -85,6 +87,9 @@ sudo apt install ros-humble-desktop
 
 # RealSense camera driver
 sudo apt install ros-humble-realsense2-camera
+
+# cv_bridge (required for point cloud visualization)
+sudo apt install ros-humble-cv-bridge
 
 # TF2 tools
 sudo apt install ros-humble-tf2-ros ros-humble-tf2-tools
